@@ -10,14 +10,14 @@ A passionate and motivated Computer Science student and a Data Analyst.<br>With 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AtulyaRajSingh&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
+## 🏆 Portfolio Website 
 ![](https://github-profile-trophy.vercel.app/?username=AtulyaRajSingh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 [atulyarajsingh.github.io ](https://atulyarajsingh.github.io) 
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
+
 ![](https://github-contributor-stats.vercel.app/api?username=AtulyaRajSingh&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
