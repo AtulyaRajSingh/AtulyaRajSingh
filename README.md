@@ -12,7 +12,7 @@ A passionate and motivated Computer Science student and a Data Analyst.<br>With 
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=AtulyaRajSingh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-atulyarajsingh.github.io 
+[atulyarajsingh.github.io ](https://atulyarajsingh.github.io) 
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
